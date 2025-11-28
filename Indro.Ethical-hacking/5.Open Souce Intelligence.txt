@@ -1,0 +1,54 @@
+There are four key areas of focus:
+ 1. Exploratory Link Analysis
+ 2. Data Mining
+ 3. Establishing Links
+ 4. Analyzing Links
+ 
+Because it's available to everyone,the bad actors can use this information too.That's why an OSINT audit is critical for the organization.An OSINT audit will help you document the information that the bad actors may be workingwith and identify the sources of the information leakage in the organization
+
+ 1. Exploratory Link Analysis
+---------------------------------
+1. Mining
+Review the data and information we already have and try to gather more data based on what we have. This can include:
+ - The digital and physical infrastructure of the organization
+ - The employees and other people associated with the organization
+ - Information on operations, including events and announcements.
+2. Build Links
+Establish relationships between all the data gathered. We can create:
+ - Forward links that tell us how old information is related to new information
+ - Backward links that tell us how new information relates to the old source
+3. Analyze
+Examine the links and relationships we built
+ - Look at the importance and closeness of elements
+ - Create new information and develop conclusions
+ 
+  2. Data Mining
+---------------------------------
+Three Sources of OSINT Data
+ 1. Infrastructure: There are two types of infrastructure: physical and digital.
+ 2. Operations: 
+    - internal : For information on internal operations, we might look for the employee work shift schedule and the resource requirements in terms of people and technology. You can find this information on job posting sites, freelance websites, or the Careers page of the organization's website
+	- External: we might look for partner networks for sales communication or distribution. This information can be easy to find, especially if a company has a dedicated section of their website to promote their partnerships. 
+ 3. Employees : employees may leak information on social media and other websites. linkedin, social media, blogs, medium, redit, instagram
+ 
+
+ exploratory data analysis: use tools like "Maltego"
+
+rocket 2
+aeroplane 2
+hot air baloon 1
+cloud 1
+satellite -1
+fireball 2
+helicopter 1
+car 1
+bike -1
+ship -1
+
+my daughter is doing an science project salt water battery using 
+- water, salt
+- copper plate
+- inclined plane screw
+- connecting wire
+- paper cup
+generate a short and crisp presentation for her to explain during the expo, she is study

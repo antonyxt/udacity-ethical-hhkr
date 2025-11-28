@@ -1,0 +1,66 @@
+This consists of 11 phases
+1. Information gathering
+   - information like whichweb server is being used by the web application?Which application is actually running?Is it a custom coded app?Or a popular open source framework like WordPress, Joomla, Drupal etc?How many apps are running on the same server?How many pages are there on this web application
+   
+2. Configuration and deployment management testing
+   -  tests related tosecurity configurations and deployment of the web application on the internet.There can be tests like,which type of file are accepted and processed by the web server hosting this application?Or which file permissions are configured for the outside visitors like us?There can be tests like which admin interfaces are accessible?Who has the privilege to a access them?
+   
+3. Identity management testing
+   - consists of all the tests about how the web application manages peoples identity.There can be tests like registers and account and create a username.Are the usernames easily guessable?For example, do they have an admin user?Or is there any way to extract the usernames fromthe web application itself if it is not configured or deployed properly?There can also be tests like how strong is the policy for creating usernames?Does it requires a minimum length or a maximum length?What character sets are allowed?
+   
+4. Authentication testing
+   -  includes all the tests that are related tothe passwords and other authentication mechanism.Examples can be, can we access the application using default credentials?Because many applications and components are built withdefault credentials like username and password as admin,admin, or admin, password.Sometimes organizations forget to changethese default credentials and remove the accounts from the system.What is the policy of creating passwords?Does it requires a minimum length,or a maximum length?Or which character sets are allowed?There can also be tests like what happenswhen a wrong password is attempted multiple times?Does the account gets locked?Is the lockout temporary or permanent?
+   
+5. Authorization testing
+   - This involves tests related to the access level of user.Example of these tests can be,can an anonymous user bypassthe login mechanisms and access the resources which requires a valid login?Can an authenticated user open other users' files or change other user's information?Or tests like, can a user escalate their privileges,for example, from a standard user to an admin user?
+   
+6. Session management testing
+   - It is about testing how the web application manages a user's session.These tests can be;Which mechanism is used to track a user session?Are cookies being used?Is there a secret code in the authorization header?Is it possible to steal a user's session?Or there can be tests? How does the log out functionality work?When you logout from one device,does the same account gets logged out from all the other devices where it is logged in?
+   
+7. Input validation testing
+   - It includes all the tests related tothe user input and validation on the web application and server.Examples are: Can a user directly input a command which gets executed on a web server?Or can a user directly issue queries to the database server?Further, can a user inject code which gets rendered on the web application itself?
+   
+8. Testing for error handling
+   - This category deals with the web application behavior when an error occurs.There can be tests like,does the website show the default error page,which generally reveals various service versions?This can easily happen when a page is not found or it is broken.They can also be a test on,does the website leak information aboutthe database server when some data processing error occurs?
+   
+9. Testing for week cryptography
+   - It is all about cryptography related matters like,does the application use the SSL certificate?Is the SSL certificate valid?If yes, is it using a strong encryption key?For a reference, it may take less than 10 minutes to break a 56-bit key,but it may take millions of years to break a 256-bit key.How does the application store sensitive data like passwords and credit card numbers?Are they hashed and what type of hash?
+  
+10. Business logic testing
+   - In business logic testing,we consider typical situations in edge cases.How does the app react when a user do something which is unexpected or unusual?For example, let's take a look at an app which has a three-step process.Where, the user creates an account on step one,provides a credit card information on step two,and then selects a video that they want to watch on step three.What will happen if a hacker registers an account and then directly skips to selecting the video page URL?Will it allow them to watch the video orgive an error about the missing payment information.
+   
+11. Client side testing
+    - It involves testing the applications againstthe attacks where server-side processing is not required.Everything happens on the user's browser.For an example, let's look at a banking website.A hacker may create a website and then use an iframe to embed the bank's login page onthat website and further add an invisible iframe to capture the data that the users are entering.If a user opens this website,the credentials can be stolen by the hacker using the invisible iframe.The legitimate bank's website servers never receives any data and everything happens on the user's browser itself using the invisible iframe that the hacker created.These were 11 categories underOS WSTG and we will look at some of these tests later in this lesson.
+
+Go through OWASP and test the vulnerabilities which is applicable use burpsuite to semi atomate(setup  proxy, use repeater to modify the request and repeat, intruder to send the request in loop etc)
+SQL map for fully automating sql injection
+ - sql map needs to pass a request parameter to exploit the vulnerabilities, but if a form is posting/submitting requet then that URL may not be shown in browser
+ - in that case turn on burpsuite configure proxy the got to history page and locate the request and export to a req file and use it in SQLmap "sqlmap -r req.txt"
+ - Extract all databases on the web application using "sqlmap -r req.txt --dbs"
+ - Select the database named sbva and extract all tables using "sqlmap -r req.txt -D sbva_main --tables"
+ - Dump the login table using "sqlmap -r req.txt -D sbva_main -T login --dump"
+ 
+Using Nikto To Audit Web Server Security
+----------------------------------------
+1. apt-get install nikto -y # install nikto
+2. nikto -host <IP address> # scan and provide lot of information about the web server and common vulnerabilities this can be find manually but nikto will finish within 20 seconds
+
+Commix	A fully automated tool used to test an application against command injection vulnerabilities
+XSS Strike	A fully automated tool used to test an application against cross-site scripting vulnerabilities
+wpscan : wordpress security scanner
+- "wpscan -e ap,at,u --url http://sbva.local/blog"
+  ap -  all plugin
+  at - all themes
+  u  - users
+  XML RPC not an vulnerability but brute forcing passwords becomes much more faster
+- previous command may create detect user names from word press
+- now we can try brute forcing for password by saving user name to a file "users" and password to file pass and with below command
+  "wpscan -U users -P pass --url http://sbva.local/blog"
+testing other devices
+OWASP MSTG(Mobile Security Testing Guide): for testing guideliness about testing mobile apps
+the Cloud Penetration Testing Playbook from CSA that stands for Cloud Security Alliance
+OSSTMM ,which stands for the Open Source Security Testing Methodology Manual
+PTES, which is the Penetration Testing Execution Standard
+ISSAF,which is the Information System Security Assessment Framework
+publications from NIST like SP 800-53,which is the Security and PrivacyControls for Federal Information Systems and Organizations
+industry is wide and hence methodalogies find read reseacrg and use it
