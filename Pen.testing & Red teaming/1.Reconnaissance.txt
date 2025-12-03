@@ -1,0 +1,59 @@
+Reconnaissance, "recon" for short, is the systematic attempt to locate, gather, identify, and record information about the target.
+Recon is conducted by a pen-tester so they can obtain useful information that can help them gain access later.
+
+Useful information to look for during Reconnaissance:
+ - What information is available about the company?
+ - Has the company been involved in a previous breach?
+ - Where is the company's website hosted?
+ - What DNS records does the company maintain?
+ - What is the employee's behavior?
+ 
+---------------------------------------------
+How to Use Search Engines
+Used to find information that is publicly accessible
+Some information you may look for:
+ - Website Platform
+ - Job Postings
+ - Press Release Articles
+ - Videos
+---------------------------------------------
+Summary of Search Engines
+This video reviewed the following search engine operators:
+
+ - Site: Youtube.com
+   Will only search for information on Youtube.com
+   
+ - Inurl: YouTube
+   The search result will show web pages with the word “YouTube” inside their URL
+   
+ - Allintitle: YouTube courses
+   Your search result will be limited to only those with YouTube and Courses in the title
+   
+ - Allinurl:Youtube.com courses
+   The search result will only show when the URL has “YouTube” and “courses” in it
+   
+ - Cache: Youtube.com
+   Show web pages that were cached. If the website has changed, you can use this command to see what it looked like in the past.
+   
+ -  Link: Youtube.com
+    List webpages that contains Youtube.com as a link
+	
+ - Related: YouTube
+   List out pages similar to YouTube
+   
+ - Define: Youtube.com
+   Gives a definition of the word YouTube
+---------------------------------------------------
+ - WHOIS(opens in a new tab): This is a database that stores domain names and the individual to whom it's registered
+ 
+ - Shodan(opens in a new tab): This is a robust tool that can be used for passive recon and beyond… Shodan is a search engine for devices that are reachable from the internet.
+ 
+ - Netcraft(opens in a new tab): You can use Netcraft to find out more information about your target's network, SSL/TLS, hosting history, and sender policy framework, to name a few.
+ 
+ - Archive.org(opens in a new tab): Like a library, it is a digital archive of the internet. Using this method, you will be able to see how your target has evolved over time.
+ 
+ - Creepy(opens in a new tab): This is a tool that gathers data from social networks like Twitter, Instagram, and other online sources to give you geographical information about when people make their posts.
+ 
+ - Hover: Typosquatting ideas using Hover.
+ 
+ - DNS mapping

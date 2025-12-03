@@ -64,3 +64,12 @@ PTES, which is the Penetration Testing Execution Standard
 ISSAF,which is the Information System Security Assessment Framework
 publications from NIST like SP 800-53,which is the Security and PrivacyControls for Federal Information Systems and Organizations
 industry is wide and hence methodalogies find read reseacrg and use it
+
+request & Response
+===================
+Open a Terminal in your analyst machine and send a GET request to fetch the contents of the configuration file.
+ - curl -X GET http://sbva.local/includes/config.db # this will show the content of file
+ - curl -X GET http://sbva.local/includes/config.db --head # this will return the header 
+ - curl -X OPTIONS https://www.thoothoor.com/v5/member_directory.asp --head # tells what is possible with that path like GET, HEAD, PUT and DELETE are available or not
+ - curl -X PUT -T config.db http://sbva.local/includes/config.db  # if put is allowwd we can modify the file and simply take control of the system, may be open php shell etc
+ - curl -X DELETE http://sbva.local/includes/config.db # even we can delete

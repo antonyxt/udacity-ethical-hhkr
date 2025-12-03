@@ -52,3 +52,28 @@ my daughter is doing an science project salt water battery using
 - connecting wire
 - paper cup
 generate a short and crisp presentation for her to explain during the expo, she is study
+
+Recap
+===================
+Guidelines For Offensive OSINT
+Offensive OSINT is always risky, but it will be more likely to succeed if you follow best practices. You should use:
+
+Out-of-band communication: You should avoid regular communication channels that could be monitored or disrupted. Using a secret email address or emergency phone number makes it more difficult for the hacker to monitor communications.
+Fake social media profiles: Social media providers often send notifications when a profile is viewed, so if you use your own account, the target may know that you are looking for them.
+Passive information gathering channels: Avoid tools that send information like your IP address to the target. If you need to use a tool that doesn't support passive information gathering, use a VPN connection from another country to disguise your origin.
+Need-to-know: Do not tell anyone about the analysis except the people you need to get data from to complete the analysis.
+
+Exploratory Link Analysis
+We learned about the Exploratory Link Analysis process: about the Mine > Link > Analyze.
+
+Data Mining
+We looked at three categories of OSINT data: infrastructure, operations, and employees and how to mine data using the OSINT Framework.
+
+Building Links
+We learned how to establish links between the data we find using Maltego. With Maltego, we can manage the process and use Arrows, Collections, and Notes to establish the relationships.
+
+Analyzing Links
+We also learned how to analyze links using Tree, Universe, and Organic models to discover new information and build conclusions about the data we gathered.
+
+Offensive OSINT
+We ended this lesson with a discussion about using OSINT to target hackers to uncover their identities.
